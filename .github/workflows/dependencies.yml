@@ -18,8 +18,8 @@ jobs:
           python3 - <<'PY'
           import hashlib, json, os, sys
           from urllib.parse import quote
-          base = "https://raw.githubusercontent.com/%s/%s/Dependencies/" % (
-              os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_REF_NAME"])
+          # The loader only accepts "master/" in the address, whichever branch this runs on.
+          base = "https://raw.githubusercontent.com/%s/master/Dependencies/" % os.environ["GITHUB_REPOSITORY"]
           names = sorted((n for n in os.listdir("Dependencies") if n.lower().endswith(".dll")), key=str.lower)
           if not names:
               sys.exit("No DLL found in Dependencies/, Dependencies.json is left unchanged.")
