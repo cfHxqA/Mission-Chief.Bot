@@ -22,8 +22,8 @@ jobs:
           if not os.path.isdir("Assets"):
               sys.exit("Assets/ directory not found, Assets.json is left unchanged.")
 
-          base = "https://raw.githubusercontent.com/%s/%s/Assets/" % (
-              os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_REF_NAME"])
+          # The loader only accepts "master/" in the address, whichever branch this runs on.
+          base = "https://raw.githubusercontent.com/%s/master/Assets/" % os.environ["GITHUB_REPOSITORY"]
 
           paths = []
           for root, _, files in os.walk("Assets"):
