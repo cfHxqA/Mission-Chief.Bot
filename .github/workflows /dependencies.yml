@@ -1,0 +1,50 @@
+name: Dependency hashes
+on:
+  push:
+    branches: [main, master]
+    paths: ["Dependencies/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dependency-hashes-${{ github.ref }}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write Dependencies.json
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, sys
+          from urllib.parse import quote
+          base = "https://raw.githubusercontent.com/%s/%s/Dependencies/" % (
+              os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_REF_NAME"])
+          names = sorted((n for n in os.listdir("Dependencies") if n.lower().endswith(".dll")), key=str.lower)
+          if not names:
+              sys.exit("No DLL found in Dependencies/, Dependencies.json is left unchanged.")
+          # Keep the existing order, new files go to the end, deleted files drop out.
+          order = []
+          if os.path.exists("Dependencies.json"):
+              with open("Dependencies.json", encoding="utf-8-sig") as file:
+                  order = [entry["url"].rsplit("/", 1)[-1] for entry in json.load(file)]
+          names.sort(key=lambda n: order.index(quote(n)) if quote(n) in order else len(order))
+          entries = []
+          for name in names:
+              with open(os.path.join("Dependencies", name), "rb") as file:
+                  data = file.read()
+              if data.startswith(b"version https://git-lfs"):
+                  sys.exit(name + " is only a Git LFS pointer.")
+              entries.append({"md5": hashlib.md5(data).hexdigest(), "url": base + quote(name)})
+          with open("Dependencies.json", "w", encoding="utf-8", newline="\n") as file:
+              file.write(json.dumps(entries, indent=2) + "\n")
+          PY
+      - name: Commit if changed
+        run: |
+          git add Dependencies.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update dependency hashes"
+          git pull --rebase
+          git push
