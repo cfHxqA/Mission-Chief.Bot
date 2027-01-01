@@ -1,0 +1,73 @@
+name: Asset hashes
+on:
+  push:
+    branches: [main, master]
+    paths: ["Assets/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: asset-hashes-${{ github.ref }}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write Assets.json
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, sys
+          from urllib.parse import quote
+
+          if not os.path.isdir("Assets"):
+              sys.exit("Assets/ directory not found, Assets.json is left unchanged.")
+
+          # The loader only accepts "master/" in the address, whichever branch this runs on.
+          base = "https://raw.githubusercontent.com/%s/master/Assets/" % os.environ["GITHUB_REPOSITORY"]
+
+          paths = []
+          for root, _, files in os.walk("Assets"):
+              for name in files:
+                  if name.startswith("."):
+                      continue
+                  full_path = os.path.join(root, name)
+                  if not os.path.isfile(full_path):
+                      continue
+                  rel = os.path.relpath(full_path, "Assets").replace(os.sep, "/")
+                  paths.append(rel)
+
+          paths.sort(key=str.lower)
+          if not paths:
+              sys.exit("No files found in Assets/, Assets.json is left unchanged.")
+
+          # Keep the existing order only for files that actually exist.
+          existing = {quote(p, safe="/") for p in paths}
+          order = {}
+          if os.path.isfile("Assets.json"):
+              with open("Assets.json", encoding="utf-8-sig") as file:
+                  for entry in json.load(file):
+                      rel_url = entry["url"].split("/Assets/", 1)[-1]
+                      if rel_url in existing and rel_url not in order:
+                          order[rel_url] = len(order)
+          paths.sort(key=lambda p: order.get(quote(p, safe="/"), len(order)))
+
+          entries = []
+          for rel in paths:
+              with open(os.path.join("Assets", rel), "rb") as file:
+                  data = file.read()
+              if data.startswith(b"version https://git-lfs"):
+                  sys.exit(rel + " is only a Git LFS pointer.")
+              entries.append({"md5": hashlib.md5(data).hexdigest(), "url": base + quote(rel, safe="/")})
+
+          with open("Assets.json", "w", encoding="utf-8", newline="\n") as file:
+              file.write(json.dumps(entries, indent=2) + "\n")
+          PY
+      - name: Commit if changed
+        run: |
+          git add Assets.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update asset hashes"
+          git pull --rebase
+          git push
