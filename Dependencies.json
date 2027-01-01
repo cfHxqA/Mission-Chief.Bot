@@ -8,7 +8,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/System.Linq.Async.dll"
   },
   {
-    "md5": "0e3ec9cb49688b4754985436c7494286",
+    "md5": "b43d4fa4c5796457246d45b384bfbd29",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Snappier.dll"
   },
   {
@@ -24,11 +24,11 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Threading.dll"
   },
   {
-    "md5": "12af75a7434838457d9fd96051261694",
+    "md5": "5d05f561191ae5a3233215eeb8e60509",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Net.Http.Headers.dll"
   },
   {
-    "md5": "de2bd439f7ba11bc33917eeeab9ad3b5",
+    "md5": "637075fe886a11998d5f619e7d947c89",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/WatsonWebserver.dll"
   },
   {
@@ -44,7 +44,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Aggregation.dll"
   },
   {
-    "md5": "71c4f40cad83fd2052d36133e01a6317",
+    "md5": "6b872377c1adc69e7c030379e4d01bb5",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Extensions.Configuration.dll"
   },
   {
@@ -52,7 +52,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Konscious.Security.Cryptography.Argon2.dll"
   },
   {
-    "md5": "fa36c6313ba3018bee883b41bd8717cc",
+    "md5": "3052503396cdecb1fbf4040efdb7d963",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/VIEApps.Components.WebSockets.dll"
   },
   {
@@ -60,7 +60,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Extensions.Primitives.dll"
   },
   {
-    "md5": "f14cac26046d7f2a202f1cd8d7d0f9b0",
+    "md5": "9673433453de455e35d1a901022b7bd2",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Jint.dll"
   },
   {
@@ -72,7 +72,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.dll"
   },
   {
-    "md5": "c9dd0e50532a9ebad7deb61035765ef7",
+    "md5": "3c32711616f3344f17c1116cdc567480",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.AspNetCore.WebUtilities.dll"
   },
   {
@@ -108,7 +108,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Konscious.Security.Cryptography.Blake2.dll"
   },
   {
-    "md5": "e6a747b68ebf7a2608936f3a095c271d",
+    "md5": "ce315fd3ce91c84aae7d13666c6f2639",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/VIEApps.Components.Utility.dll"
   },
   {
@@ -128,7 +128,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Caching.dll"
   },
   {
-    "md5": "6c2dbb674f5f8ffcd6e9ab3fb7d04bf8",
+    "md5": "ede64254962939e08835728ec5e54861",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/System.Security.Cryptography.ProtectedData.dll"
   },
   {
@@ -156,15 +156,15 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Build.Framework.dll"
   },
   {
-    "md5": "fad83206b5b3a7659e9ae57ffae1deeb",
+    "md5": "a0d4d728a60e8d62dcf987bb9e922179",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/ZstdSharp.dll"
   },
   {
-    "md5": "f18bfdfad5556f4421c0f8a8627541ec",
+    "md5": "dc1938a3f27ba3c7579677195597d951",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/System.Configuration.ConfigurationManager.dll"
   },
   {
-    "md5": "78e0392ad6b8968795c9d7daac5c3d13",
+    "md5": "7474dca1691903a3ebb7cb9ccbb9098c",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/System.Diagnostics.EventLog.dll"
   },
   {
@@ -176,11 +176,11 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/UrlMatcher.dll"
   },
   {
-    "md5": "a19998384c5a5ca34b1369f049c396fb",
+    "md5": "1bf14fb688b60652946b7dd0b88cbf42",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/SharpCompress.dll"
   },
   {
-    "md5": "9545c2856011cdf158faf3dd5787fede",
+    "md5": "ccfcafe17d96a15f1701d7dcf90f9d5d",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Acornima.dll"
   }
 ]
