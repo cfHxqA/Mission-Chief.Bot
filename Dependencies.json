@@ -16,11 +16,11 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Timestamps.dll"
   },
   {
-    "md5": "65a21074584373ec8a3b0cc00794d3b3",
+    "md5": "75581da13ee3594a7864ca4d3a7f0678",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Common.dll"
   },
   {
-    "md5": "e582f00377e80a3f77940ee2fb06f825",
+    "md5": "c3bbbb80d468958130fef713a8f1901b",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Threading.dll"
   },
   {
@@ -40,7 +40,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Extensions.Logging.Abstractions.dll"
   },
   {
-    "md5": "df7fb38f2cc55ea3cd1b870b3c871b27",
+    "md5": "9861bd2e392e9cfd3d9cd7932893b816",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Aggregation.dll"
   },
   {
@@ -68,7 +68,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Newtonsoft.Json.Schema.dll"
   },
   {
-    "md5": "404933ef5a96a5e75f067e91ed857b96",
+    "md5": "c6162515253b1c8792a66adfbc089332",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.dll"
   },
   {
@@ -92,7 +92,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/System.IO.Hashing.dll"
   },
   {
-    "md5": "acbc96f3fa18508267b73f21a382940a",
+    "md5": "0e35da5a4f85b525445bf3a0cf643ccc",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/HtmlAgilityPack.dll"
   },
   {
@@ -100,7 +100,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/IpMatcher.dll"
   },
   {
-    "md5": "5a15727981c00b63536809f04c764411",
+    "md5": "7f524c0c750f1e10fc45975ffa287b3a",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Model.dll"
   },
   {
@@ -124,7 +124,7 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Newtonsoft.Json.dll"
   },
   {
-    "md5": "3c676aa929d905efed14d880bb7e962a",
+    "md5": "9693c7a0bd83a150e6a66c252a1c51c7",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Caching.dll"
   },
   {
