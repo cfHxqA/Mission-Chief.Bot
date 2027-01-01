@@ -32,14 +32,6 @@
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/WatsonWebserver.dll"
   },
   {
-    "md5": "bfd833226061c824e6210b9be71276bc",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/WatsonWebserver.Core.dll"
-  },
-  {
-    "md5": "b26484c3af80f845a6c397faba71c5f7",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Extensions.Logging.Abstractions.dll"
-  },
-  {
     "md5": "9861bd2e392e9cfd3d9cd7932893b816",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/PostSharp.Patterns.Aggregation.dll"
   },
@@ -54,10 +46,6 @@
   {
     "md5": "3052503396cdecb1fbf4040efdb7d963",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/VIEApps.Components.WebSockets.dll"
-  },
-  {
-    "md5": "c0595d3b79f29d6613dae9f152b22c0a",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Extensions.Primitives.dll"
   },
   {
     "md5": "9673433453de455e35d1a901022b7bd2",
@@ -78,14 +66,6 @@
   {
     "md5": "2da4adb065f10d2fa4c73fb6639d9ff9",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Noemax.Compression.dll"
-  },
-  {
-    "md5": "1039351806d4b51a3d9a46575d75f5b1",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Extensions.Configuration.Abstractions.dll"
-  },
-  {
-    "md5": "2f6f0c47136e38c0587d70b71d1b14fe",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Extensions.Options.dll"
   },
   {
     "md5": "3d19ac5866e193231aab0888eac74a56",
@@ -110,10 +90,6 @@
   {
     "md5": "ce315fd3ce91c84aae7d13666c6f2639",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/VIEApps.Components.Utility.dll"
-  },
-  {
-    "md5": "68f8a1e09203694f75a17c998903d269",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/WatsonWebsocket.dll"
   },
   {
     "md5": "fa585497904b94cf190ec2b601850677",
@@ -146,14 +122,6 @@
   {
     "md5": "8c006df42840418fa41d2b1a401a290d",
     "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.IO.RecyclableMemoryStream.dll"
-  },
-  {
-    "md5": "92c2a8739405ff35658a3b59f74f5f09",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Extensions.DependencyInjection.Abstractions.dll"
-  },
-  {
-    "md5": "35234f1bb2e677c2ca3b7664bd08d64f",
-    "url": "https://raw.githubusercontent.com/cfHxqA/Mission-Chief.Bot/master/Dependencies/Microsoft.Build.Framework.dll"
   },
   {
     "md5": "a0d4d728a60e8d62dcf987bb9e922179",
